@@ -12,7 +12,8 @@ import lombok.Setter;
 @NoArgsConstructor
 
 @Entity
-public class FileUpload {
+public class
+  FileUpload {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
